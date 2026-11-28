@@ -42,7 +42,8 @@ SERVICE
 ```bash
 JAVA_ARGS_APPEND="-Xmx1G \
   -XX:+UseG1GC \
-  -XX:MaxGCPauseMillis=100"
+  -XX:MaxGCPauseMillis=100 \
+  -XX:+ExitOnOutOfMemoryError" 
 ```
 
 * sudo systemctl daemon-reload
